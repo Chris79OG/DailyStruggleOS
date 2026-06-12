@@ -1,0 +1,102 @@
+# DailyStruggleOS private-by-default ignore rules
+
+# Local DailyStruggleOS memory and agent scratch
+/.dailystruggleos/STATE.local.md
+/.dailystruggleos/*.local.md
+/.dailystruggleos/local/
+/.dailystruggleos/cache/
+/.dailystruggleos/tmp/
+/.dailystruggleos/user/
+
+# User-owned private areas
+/inbox/**
+!/inbox/
+!/inbox/README.md
+
+/ideas/**
+!/ideas/
+!/ideas/README.md
+
+/projects/**
+!/projects/
+!/projects/README.md
+
+/work/**
+!/work/
+!/work/README.md
+
+/life/**
+!/life/
+!/life/README.md
+
+/finance/**
+!/finance/
+!/finance/README.md
+
+/documents/**
+!/documents/
+!/documents/README.md
+
+/decisions/**
+!/decisions/
+!/decisions/README.md
+
+/reviews/**
+!/reviews/
+!/reviews/README.md
+
+/archive/**
+!/archive/
+!/archive/README.md
+
+# Public synthetic examples should remain trackable even if a parent workspace
+# has broad ignore rules for generic folder names.
+!/example/
+!/example/**
+
+# Raw, exports, caches, and generated local material
+/raw/
+/private/
+/exports/
+/tmp/
+/.tmp/
+/.cache/
+/cache/
+/logs/
+*.log
+*.tmp
+*.bak
+apps/inbox-swipe/*.local.json
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.secret
+*.secrets
+secrets/
+credentials/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependency/build folders if users extend the kit
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
